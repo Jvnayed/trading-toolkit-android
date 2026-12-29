@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Trading Toolkit</string>
+    <string name="app_name">Finance</string>
     <string name="accessibility_service_description">Monitors foreground apps to display a solid black block screen for restricted apps outside allowed windows.</string>
 </resources>
